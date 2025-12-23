@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "A13c55q3CG4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PrathiJanardhanSahru\\OneDrive - ValueMomentum, Inc\\Projects\\dotnet-project\\MyWebApi\\MyWebApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PrathiJanardhanSahru\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "C:\\Users\\PrathiJanardhanSahru\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
